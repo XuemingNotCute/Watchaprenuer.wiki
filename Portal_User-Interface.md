@@ -151,7 +151,7 @@ fail
 
 ------
 
-####5.忘记密码
+#### 5. Forgot password
 **/user/forget_get_question.do**
 
 localhost:8080/user/forget_get_question.do?username=geely
